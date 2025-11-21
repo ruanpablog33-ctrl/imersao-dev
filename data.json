@@ -1,0 +1,370 @@
+[
+  {
+    "nome": "JavaScript",
+    "descricao": "Linguagem de programação interpretada de alto nível, usada principalmente para desenvolvimento web front-end.",
+    "ano": 1995,
+    "linguagem": true,
+    "proprietario": {
+      "criador": "Brendan Eich",
+      "organizacao": "Netscape"
+    },
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+  },
+  {
+    "nome": "Python",
+    "descricao": "Linguagem de programação de alto nível, interpretada, de propósito geral, com foco em legibilidade de código.",
+    "ano": 1991,
+    "linguagem": true,
+    "proprietario": {
+      "criador": "Guido van Rossum",
+      "organizacao": "Python Software Foundation"
+    },
+    "link": "https://www.python.org/"
+  },
+  {
+    "nome": "Java",
+    "descricao": "Linguagem de programação orientada a objetos, popular para aplicações empresariais, web e mobile (Android).",
+    "ano": 1995,
+    "linguagem": true,
+    "proprietario": {
+      "criador": "James Gosling",
+      "organizacao": "Sun Microsystems (agora Oracle)"
+    },
+    "link": "https://www.java.com/"
+  },
+  {
+    "nome": "C#",
+    "descricao": "Linguagem de programação moderna, orientada a objetos e desenvolvida pela Microsoft para a plataforma .NET.",
+    "ano": 2000,
+    "linguagem": true,
+    "proprietario": {
+      "criador": "Anders Hejlsberg",
+      "organizacao": "Microsoft"
+    },
+    "link": "https://docs.microsoft.com/pt-br/dotnet/csharp/"
+  },
+  {
+    "nome": "Go",
+    "descricao": "Linguagem de programação compilada e concorrente desenvolvida pelo Google, focada em simplicidade e eficiência.",
+    "ano": 2009,
+    "linguagem": true,
+    "proprietario": {
+      "criador": "Robert Griesemer, Rob Pike, Ken Thompson",
+      "organizacao": "Google"
+    },
+    "link": "https://go.dev/"
+  },
+  {
+    "nome": "HTML",
+    "descricao": "Linguagem de marcação utilizada na construção de páginas na Web. Não é uma linguagem de programação.",
+    "ano": 1993,
+    "linguagem": false,
+    "proprietario": {
+      "criador": "Tim Berners-Lee",
+      "organizacao": "W3C"
+    },
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/HTML"
+  },
+  {
+    "nome": "TypeScript",
+    "descricao": "Um superset do JavaScript que adiciona tipagem estática opcional à linguagem, facilitando o desenvolvimento de aplicações escaláveis.",
+    "data_criacao": "2012",
+    "link": "https://www.typescriptlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "frontend",
+      "backend",
+      "microsoft",
+      "tipagem estática"
+    ]
+  },
+  {
+    "nome": "Kotlin",
+    "descricao": "Uma linguagem de programação moderna, concisa e pragmática, totalmente interoperável com Java, amplamente usada para desenvolvimento Android e backend.",
+    "data_criacao": "2011",
+    "link": "https://kotlinlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "android",
+      "jvm",
+      "backend"
+    ]
+  },
+  {
+    "nome": "Rust",
+    "descricao": "Uma linguagem de programação de sistemas focada em segurança, especialmente concorrência e gerenciamento de memória, garantindo alta performance.",
+    "data_criacao": "2010",
+    "link": "https://www.rust-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "sistemas",
+      "performance",
+      "memória segura"
+    ]
+  },
+  {
+    "nome": "Swift",
+    "descricao": "Linguagem de programação desenvolvida pela Apple para criar aplicativos para iOS, macOS, watchOS e tvOS, priorizando segurança e velocidade.",
+    "data_criacao": "2014",
+    "link": "https://www.swift.org/",
+    "tags": [
+      "linguagem de programação",
+      "mobile",
+      "apple",
+      "ios"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descricao": "Um framework progressivo para construção de interfaces de usuário, conhecido por sua simplicidade, reatividade e curva de aprendizado suave.",
+    "data_criacao": "2014",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "interface de usuário",
+      "reatividade"
+    ]
+  },
+  {
+    "nome": "Angular",
+    "descricao": "Um framework robusto e completo, mantido pelo Google, utilizado para a construção de Single Page Applications (SPAs) em larga escala.",
+    "data_criacao": "2016",
+    "link": "https://angular.io/",
+    "tags": [
+      "framework",
+      "frontend",
+      "google",
+      "typescript",
+      "spa"
+    ]
+  },
+  {
+    "nome": "Next.js",
+    "descricao": "Um framework de desenvolvimento web baseado em React que oferece renderização do lado do servidor (SSR) e geração estática de sites (SSG).",
+    "data_criacao": "2016",
+    "link": "https://nextjs.org/",
+    "tags": [
+      "framework",
+      "fullstack",
+      "ssr",
+      "react"
+    ]
+  },
+  {
+    "nome": "Svelte",
+    "descricao": "Um compilador que transforma código declarativo em código imperativo altamente eficiente, movendo o trabalho de frameworks pesados para a etapa de compilação.",
+    "data_criacao": "2016",
+    "link": "https://svelte.dev/",
+    "tags": [
+      "framework",
+      "frontend",
+      "compilador",
+      "reatividade"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Um sistema de gerenciamento de banco de dados objeto-relacional de código aberto, conhecido por sua robustez, extensibilidade e conformidade com padrões SQL.",
+    "data_criacao": "1989",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "sql",
+      "open source",
+      "objeto-relacional"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Um banco de dados NoSQL orientado a documentos, que armazena dados em documentos BSON (semelhantes a JSON) com esquemas flexíveis.",
+    "data_criacao": "2009",
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "documento",
+      "escalabilidade"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Um armazenamento de estrutura de dados em memória (in-memory data store) usado como cache, banco de dados ou message broker, conhecido por sua velocidade.",
+    "data_criacao": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "banco de dados",
+      "cache",
+      "in-memory",
+      "chave-valor"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Uma plataforma para desenvolver, enviar e executar aplicações dentro de contêineres, garantindo consistência entre ambientes.",
+    "data_criacao": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "devops",
+      "containerização",
+      "ferramenta",
+      "virtualização"
+    ]
+  },
+  {
+    "nome": "Kubernetes",
+    "descricao": "Um sistema de código aberto para automatizar a implantação, escalonamento e gerenciamento de aplicações em contêineres.",
+    "data_criacao": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "devops",
+      "orquestração",
+      "containerização",
+      "cloud native"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Uma ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar recursos de infraestrutura em nuvem usando arquivos de configuração.",
+    "data_criacao": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "devops",
+      "iac",
+      "cloud",
+      "hashicorp"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Uma linguagem de consulta de dados para APIs e um ambiente de execução para cumprir essas consultas, permitindo que os clientes solicitem exatamente o que precisam.",
+    "data_criacao": "2015",
+    "link": "https://graphql.org/",
+    "tags": [
+      "api",
+      "linguagem de consulta",
+      "backend",
+      "rest alternativo"
+    ]
+  },
+  {
+    "nome": "Deno",
+    "descricao": "Um runtime seguro para JavaScript e TypeScript baseado no motor V8, criado pelo desenvolvedor original do Node.js, focando em segurança e padrões web modernos.",
+    "data_criacao": "2018",
+    "link": "https://deno.com/",
+    "tags": [
+      "runtime",
+      "servidor",
+      "typescript",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Uma plataforma de streaming de eventos distribuída que permite publicar, assinar, armazenar e processar fluxos de registros em tempo real.",
+    "data_criacao": "2011",
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "mensageria",
+      "streaming",
+      "big data",
+      "distribuído"
+    ]
+  },
+  {
+    "nome": "Prometheus",
+    "descricao": "Um sistema de monitoramento e alerta de código aberto altamente popular, especializado no armazenamento de séries temporais (time series database).",
+    "data_criacao": "2012",
+    "link": "https://prometheus.io/",
+    "tags": [
+      "devops",
+      "monitoramento",
+      "alerta",
+      "time series db"
+    ]
+  },
+  {
+    "nome": "TensorFlow",
+    "descricao": "Uma biblioteca de software de código aberto para computação numérica de alto desempenho, amplamente utilizada para aprendizado de máquina e redes neurais.",
+    "data_criacao": "2015",
+    "link": "https://www.tensorflow.org/",
+    "tags": [
+      "inteligência artificial",
+      "machine learning",
+      "biblioteca",
+      "google"
+    ]
+  },
+  {
+    "nome": "React Native",
+    "descricao": "Um framework que permite o desenvolvimento de aplicativos móveis nativos para iOS e Android usando React e JavaScript/TypeScript.",
+    "data_criacao": "2015",
+    "link": "https://reactnative.dev/",
+    "tags": [
+      "mobile",
+      "framework",
+      "cross-platform",
+      "javascript"
+    ]
+  },
+  {
+    "nome": "Git",
+    "descricao": "Um sistema de controle de versão distribuído, projetado para lidar com tudo, desde projetos pequenos até muito grandes, com velocidade e eficiência.",
+    "data_criacao": "2005",
+    "link": "https://git-scm.com/",
+    "tags": [
+      "controle de versão",
+      "ferramenta",
+      "devops",
+      "colaboração"
+    ]
+  },
+  {
+    "nome": "PHP",
+    "descricao": "Uma linguagem de script de propósito geral, especialmente adequada para o desenvolvimento web, sendo a base de muitos CMS populares como o WordPress.",
+    "data_criacao": "1995",
+    "link": "https://www.php.net/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "web development",
+      "scripting"
+    ]
+  },
+  {
+    "nome": "Dart",
+    "descricao": "Uma linguagem de programação otimizada para o cliente, desenvolvida pelo Google, primariamente usada com o framework Flutter para desenvolvimento móvel e web.",
+    "data_criacao": "2011",
+    "link": "https://dart.dev/",
+    "tags": [
+      "linguagem de programação",
+      "mobile",
+      "flutter",
+      "google"
+    ]
+  },
+  {
+    "nome": "NestJS",
+    "descricao": "Um framework progressivo para construir aplicações server-side eficientes e escaláveis, baseado em TypeScript e inspiração do Angular.",
+    "data_criacao": "2017",
+    "link": "https://nestjs.com/",
+    "tags": [
+      "framework",
+      "backend",
+      "typescript",
+      "arquitetura"
+    ]
+  },
+  {
+    "nome": "WebAssembly",
+    "descricao": "Um formato de instrução binária para uma máquina virtual baseada em stack, projetado para ser um alvo de compilação portátil para linguagens de alto nível.",
+    "data_criacao": "2017",
+    "link": "https://webassembly.org/",
+    "tags": [
+      "padrão web",
+      "performance",
+      "compilação",
+      "browser"
+    ]
+  }
+]
